@@ -10,43 +10,57 @@ h1{font-size:2rem;line-height:1.2;margin:0 0 4px}h2{font-size:1.2rem;margin:32px
 p,li{color:var(--fg)} em{color:var(--muted);font-style:normal} a{color:var(--accent)} ul{padding-left:20px}
 </style></head><body><main>
 <h1>Catch — Privacy Policy</h1>
-<p><em>Last updated: 7 December 2026</em></p>
-<p>Catch (&quot;the app&quot;) is a note-taking app for iPhone and Mac, made by Endless Solutions Kft. (&quot;we&quot;). This policy explains what happens to your data. In short: your notes are yours, they live on your devices and in your own iCloud, and we do not run servers that store them.</p>
-<h2>1. Your notes stay in your own storage</h2>
+<p><em>Last updated: 8 December 2026</em></p>
+<p>Catch ("the app") is a note-taking app for iPhone and Mac. This policy explains what happens to your data. In short: your notes are yours, they live on your devices and in your own iCloud, and we do not run servers that store them.</p>
+<h2>1. Who is responsible</h2>
+<p>The data controller is <strong>Endless Solutions Kft.</strong>, 1023 Budapest, Árpád fejedelem útja 46., Hungary · company registration number 01-09-963955 · tax number 12443073-2-41 ("we").
+Contact for any privacy question or request: <strong>dobo.matyas@endlesssolutions.net</strong></p>
+<h2>2. Your notes stay in your own storage</h2>
 <ul>
-<li>Notes, feelings, times and places you record are stored <strong>on your device</strong> and in <strong>your own iCloud</strong> (a folder of your iCloud Drive that you choose, and your private iCloud database for sync signals). We (the developer) have no access to either.</li>
+<li>Notes, feelings, times, places and attachments you record are stored <strong>on your device</strong> and in <strong>your own iCloud</strong>: a folder of your iCloud Drive, and your <strong>private iCloud (CloudKit) database</strong>, which holds a full copy of each note, the texts written on your Mac and agent cards. Only your Apple Account can read them; we (the developer) have no access.</li>
+<li>Photos and scans you attach are stored with the note in the same storage.</li>
 <li>We do not sell, rent or share your notes with anyone, and we do not show ads.</li>
 </ul>
-<h2>2. The iPhone app sends no note text to anyone</h2>
+<h2>3. The iPhone app sends no note text to anyone</h2>
 <ul>
 <li>The iPhone app has <strong>no AI connection</strong> and asks for <strong>no API key</strong>. When it suggests a note type, the suggestion is made <strong>on the iPhone</strong>, without internet, from your own earlier choices.</li>
-<li>When a note contains a web link, the iPhone app may fetch <strong>that page&#x27;s title</strong> directly from the linked website, so the link can show a readable name. Nothing else is sent with this request.</li>
+<li><strong>Dictation</strong> runs on the device; no audio is kept or sent.</li>
+<li>When a note contains a web link, both apps may request <strong>that page</strong> to read its title, so the link can show a readable name. The page's address and your IP address reach that website; no cookies and nothing else is sent.</li>
 </ul>
-<h2>3. AI features on the Mac (only if you turn them on)</h2>
-<p>The Mac app can sort notes and write a daily summary and an evening text. For these, the Mac sends data <strong>directly from your Mac</strong> to the AI provider you set up, <strong>using your own API key</strong>:</p>
+<h2>4. AI features on the Mac (only if you turn them on)</h2>
+<p>The Mac app can sort notes and write a daily summary and an evening text. For these, the Mac sends data <strong>directly from your Mac</strong> to the AI provider you set up, <strong>using your own API key</strong>:
+- <strong>Anthropic</strong> (api.anthropic.com, USA), and optionally <strong>xAI</strong> (api.x.ai, USA) or <strong>DeepSeek</strong> (api.deepseek.com, which processes data in the People's Republic of China).
+- What is sent: the <strong>text and type of the notes</strong> involved, and for summaries also the <strong>time</strong>, the <strong>place name</strong> and the <strong>feeling word</strong> attached to those notes. The evening text may also include notes from recent days.
+- We do not receive or store this data. Each provider processes it under its own privacy terms, outside the EU. Without an API key on the Mac, no AI request is made.
+- If you connect <strong>your own AI agent</strong> to the Mac app (MCP), it can read and write your notes and cards; its provider's terms apply.</p>
+<h2>5. Location</h2>
+<p>If you allow it, Catch saves <strong>where a note was made</strong> (an approximate place) together with the note in your storage. To turn coordinates into a place name and to draw maps, Catch uses <strong>Apple Maps</strong>: Apple receives the coordinates under its own privacy policy. The Mac app can include the place name in AI requests (section 4). You can turn this off in Settings › Capture, or in iOS Settings.</p>
+<h2>6. Apple Health (read-only)</h2>
+<p>If you turn it on, Catch <strong>reads</strong> sleep, steps, exercise, daylight, mindful minutes and <strong>State of Mind</strong> entries to show them on your day and month pages. Health data is processed <strong>only on your iPhone</strong>: it is <strong>never</strong> sent to an AI provider, to analytics, to iCloud, or to us. Catch never writes to Apple Health. Legal basis: your explicit consent (GDPR Art. 9(2)(a)), given in the iOS Health permission screen; you can withdraw it there at any time.</p>
+<h2>7. Anonymous usage analytics</h2>
+<p>To improve the app, Catch sends <strong>usage events</strong> to <strong>PostHog</strong> (EU servers, eu.i.posthog.com; PostHog acts as our processor under a data processing agreement), for example "app opened", "note saved", "task ticked", and <strong>performance timings</strong> (how long a screen took to appear, or whether scrolling stuttered).
+- What is sent: numbers, yes/no values and fixed labels from a closed list, the app version, and a <strong>random installation ID</strong>. Your IP address reaches PostHog but is not used to locate you.
+- <strong>Never sent:</strong> the text or title of any note, feelings, places, Health data, names or contacts.
+- No personal profile is created, the data is <strong>not linked to your identity</strong>, and it is <strong>not used for tracking</strong> or advertising. We keep these events for at most <strong>12 months</strong>.
+- Legal basis: our legitimate interest in a working, fast app (GDPR Art. 6(1)(f)). You can turn it off at any time: Settings › <strong>Share anonymous usage</strong>.</p>
+<h2>8. Who else processes data</h2>
 <ul>
-<li><strong>Anthropic</strong> (api.anthropic.com), and optionally <strong>xAI</strong> (api.x.ai) or <strong>DeepSeek</strong> (api.deepseek.com).</li>
-<li>What is sent: the <strong>text of the notes</strong> involved, and for summaries also the <strong>time</strong>, the <strong>place name</strong> and the <strong>feeling word</strong> attached to those notes.</li>
-<li>We do not receive or store this data. Each provider processes it under its own privacy terms. Without an API key on the Mac, no AI request is made.</li>
+<li><strong>Apple</strong> (iCloud storage and sync, Apple Maps, notifications), under Apple's privacy policy.</li>
+<li><strong>PostHog</strong> (analytics, EU), as described in section 7.</li>
+<li><strong>AI providers you choose on the Mac</strong> (section 4).
+We do not use any other third-party service.</li>
 </ul>
-<h2>4. Location</h2>
-<p>If you allow it, Catch saves <strong>where a note was made</strong> (an approximate place) together with the note in your storage. The iPhone app never sends it anywhere; the Mac app can include the place name in AI requests for summaries (see section 3). You can turn this off in Settings › Capture, or in iOS Settings.</p>
-<h2>5. Apple Health (read-only)</h2>
-<p>If you turn it on, Catch <strong>reads</strong> sleep, steps, exercise and daylight (and mindful minutes) to show them on your day and month pages. Health data is processed <strong>only on your iPhone</strong>: it is <strong>never</strong> sent to an AI provider, to analytics, to iCloud, or to us. Catch never writes to Apple Health.</p>
-<h2>6. Anonymous usage analytics</h2>
-<p>To improve the app, Catch sends <strong>anonymous usage events</strong> to PostHog (EU servers, eu.i.posthog.com), for example &quot;app opened&quot;, &quot;note saved&quot;, &quot;task ticked&quot;, and <strong>performance timings</strong> (how long a screen took to appear, or whether scrolling stuttered) — with <strong>numbers only</strong> and a <strong>random installation ID</strong>.</p>
-<ul>
-<li><strong>Never sent:</strong> the text or title of any note, feelings, places, Health data, names or contacts.</li>
-<li>No personal profile is created, the data is <strong>not linked to your identity</strong>, and it is <strong>not used for tracking</strong> or advertising.</li>
-<li>You can turn it off at any time: Settings › <strong>Share anonymous usage</strong>.</li>
-</ul>
-<h2>7. Sharing to other apps</h2>
+<h2>9. Sharing to other apps</h2>
 <p>Catch does not send notes to other apps by itself. A note leaves Catch only when <strong>you</strong> share it (for example with the system share sheet or the clipboard), to the app you choose.</p>
-<h2>8. Children</h2>
-<p>Catch is not directed at children under 13 and we do not knowingly collect data from them.</p>
-<h2>9. Your choices</h2>
-<p>Everything above can be switched off in the app: AI features on the Mac, location, Apple Health and analytics. Deleting the app and its iCloud Drive folder removes your notes; anonymous analytics events cannot be linked back to you, so they cannot be individually retrieved.</p>
-<h2>10. Changes and contact</h2>
-<p>We will update this page when the way Catch handles data changes; the date at the top shows the latest version.</p>
-<p>Questions: <strong><a href="mailto:dobo.matyas@endlesssolutions.net">dobo.matyas@endlesssolutions.net</a></strong> · Endless Solutions Kft.</p>
+<h2>10. Deleting your data</h2>
+<ul>
+<li>Deleting the app and its iCloud Drive folder removes the files. The copy in your private iCloud database stays until you delete it: iOS Settings › your name › iCloud › Manage Account Storage › Catch, then delete its data.</li>
+<li>Analytics events are not linked to you, so we cannot find them individually; they are deleted after 12 months.</li>
+</ul>
+<h2>11. Your rights</h2>
+<p>Under the GDPR you have the right to access, correct and delete your data, to restrict or object to processing, and to data portability. Write to us at the address in section 1; we answer within one month. You can also complain to the Hungarian data protection authority: <strong>NAIH</strong> (Nemzeti Adatvédelmi és Információszabadság Hatóság), 1055 Budapest, Falk Miksa utca 9–11., www.naih.hu.</p>
+<h2>12. Children</h2>
+<p>Catch is not directed at children under 16, and we do not knowingly collect data from them.</p>
+<h2>13. Changes</h2>
+<p>We update this page when the way Catch handles data changes. The date at the top shows the latest version; the full history is public in this page's repository.</p>
 </main></body></html>
