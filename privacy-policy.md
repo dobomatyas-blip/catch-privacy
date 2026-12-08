@@ -6,7 +6,7 @@ Catch ("the app") is a note-taking app for iPhone and Mac. This policy explains 
 
 ## 1. Who is responsible
 The data controller is **Endless Solutions Kft.**, 1023 Budapest, Árpád fejedelem útja 46., Hungary · company registration number 01-09-963955 · tax number 12443073-2-41 ("we").
-Contact for any privacy question or request: **dobo.matyas@endlesssolutions.net**
+Contact for any privacy question or request: **dobomatyas@endlesssolutions.net**
 
 ## 2. Your notes stay in your own storage
 - Notes, feelings, times, places and attachments you record are stored **on your device** and in **your own iCloud**: a folder of your iCloud Drive, and your **private iCloud (CloudKit) database**, which holds a full copy of each note, the texts written on your Mac and agent cards. Only your Apple Account can read them; we (the developer) have no access.
