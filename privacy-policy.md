@@ -1,6 +1,6 @@
 # Catch — Privacy Policy
 
-_Last updated: 8 December 2026_
+_Last updated: 9 December 2026_
 
 Catch ("the app") is a note-taking app for iPhone and Mac. This policy explains what happens to your data. In short: your notes are yours, they live on your devices and in your own iCloud, and we do not run servers that store them.
 
@@ -9,7 +9,7 @@ The data controller is **Endless Solutions Kft.**, 1023 Budapest, Árpád fejede
 Contact for any privacy question or request: **dobomatyas@endlesssolutions.net**
 
 ## 2. Your notes stay in your own storage
-- Notes, feelings, times, places and attachments you record are stored **on your device** and in **your own iCloud**: a folder of your iCloud Drive, and your **private iCloud (CloudKit) database**, which holds a full copy of each note, the texts written on your Mac and agent cards. Only your Apple Account can read them; we (the developer) have no access.
+- Notes, feelings, times, places and attachments you record are stored **on your device** and in **your own iCloud**: a folder of your iCloud Drive, and your **private iCloud (CloudKit) database**, which holds a full copy of each note, the texts written on your Mac and agent cards. Only your Apple Account can read them; we (the developer) have no access. If iCloud is off on your device, your notes stay on the device.
 - Photos and scans you attach are stored with the note in the same storage.
 - We do not sell, rent or share your notes with anyone, and we do not show ads.
 
@@ -32,11 +32,12 @@ If you allow it, Catch saves **where a note was made** (an approximate place) to
 If you turn it on, Catch **reads** sleep, steps, exercise, daylight, mindful minutes and **State of Mind** entries to show them on your day and month pages. Health data is processed **only on your iPhone**: it is **never** sent to an AI provider, to analytics, to iCloud, or to us. Catch never writes to Apple Health. Legal basis: your explicit consent (GDPR Art. 9(2)(a)), given in the iOS Health permission screen; you can withdraw it there at any time.
 
 ## 7. Anonymous usage analytics
-To improve the app, Catch sends **usage events** to **PostHog** (EU servers, eu.i.posthog.com; PostHog acts as our processor under a data processing agreement), for example "app opened", "note saved", "task ticked", and **performance timings** (how long a screen took to appear, or whether scrolling stuttered).
+Catch sends anonymous **usage events** to **PostHog** (EU servers, eu.i.posthog.com; PostHog acts as our processor under a data processing agreement) **only if you agree**. Catch asks you once, in the app: _"Share anonymous usage counts?"_ Until you answer **Yes**, nothing is sent and no installation ID is created. Examples of events: "app opened", "note saved", "task ticked", and **performance timings** (how long a screen took to appear, or whether scrolling stuttered).
+
 - What is sent: numbers, yes/no values and fixed labels from a closed list, the app version, and a **random installation ID**. Your IP address reaches PostHog but is not used to locate you.
 - **Never sent:** the text or title of any note, feelings, places, Health data, names or contacts.
 - No personal profile is created, the data is **not linked to your identity**, and it is **not used for tracking** or advertising. We keep these events for at most **12 months**.
-- Legal basis: our legitimate interest in a working, fast app (GDPR Art. 6(1)(f)). You can turn it off at any time: Settings › **Share anonymous usage**.
+- Legal basis: your consent (GDPR Art. 6(1)(a); for the installation ID stored on your device, Art. 5(3) of the ePrivacy Directive). You can withdraw it at any time: Settings › **Share anonymous usage**. After that, nothing more is sent.
 
 ## 8. Who else processes data
 - **Apple** (iCloud storage and sync, Apple Maps, notifications), under Apple's privacy policy.
